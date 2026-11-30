@@ -4,7 +4,7 @@
 
 Table of our constructed stabilizer matrices for NISQ Error Correction Codes.
 For CSS codes, "Hz" and "Hx" are binary parity-check matrices defining a CSS code.
-Minimum distances are calculated using the classical algorithm of [b], [c], or [d].
+Minimum distances are calculated using [d], [e], or the classical algorithm of [b], [c].
 	
 ## Table:
 
@@ -40,7 +40,7 @@ Minimum distances are calculated using the classical algorithm of [b], [c], or [
 | 686 	| 28 	| 14 	| 13 				| 12 - 16 			| GQT		| [PCM](GQT/GenTannerSch_686_28_2017)| [1], [4] |
 | 686 	| 34 	| 13 	| 13 				| 12 - 16 			| QT		| [PCM](QT/GenTanner_686_34_1306)	| [1], [4] |
 | 688 	| 30 	| $\geq$ 19 	| 16 		| 16	 			| GB_PK		| [PCM](GB_PK/GB_688_30_w16_16)		| [1], [4] |
-| 1225 	| 32 	| $\geq$ 13 	| 12		| 12 				| QT		| [PCM](QT/Tan2TNCb_1225_32_77)	| [4], [5] |
+| 1225 	| 32 	| 14 	| 12		| 12 				| QT		| [PCM](QT/Tan2TNCb_1225_32_77)	| [4], [5] |
 | 1225 	| 225 	| 6 	| 8.8 				| 8 - 12 			| QT		| [PCM](QT/Tan2TNCb_1225_225_76)	| [4], [5] |
 
 
@@ -64,7 +64,11 @@ pp. 164–171, Jan. 2012.
 
 [d] L. P. Pryadko and W. Zeng, “dist-m4ri: Distance of a classical
 or quantum CSS code,” 2026, GitHub repository, version v0.17.4.
-[Online]. Available: https://github.com/QEC-pages/dist-m4ri
+[Online]. Available: https://github.com/QEC-pages/dist-m4ri.
+
+[e] Y.-F. Chen and C.-Y. Lai, “DistQLDPC: Minimum distance of CSS and
+QLDPC codes,” 2026, GitHub repository, commit fae495bc. [Online].
+Available: https://github.com/guluchen/DistQLDP.
 
 [1] O. Å. Mostad, E. Rosnes and H.-Y. Lin, "Asymptotically Good Generalized Quantum Tanner Codes," in IEEE Journal on Selected Areas in Information Theory, vol. 6, pp. 367-382, 2025, doi: 10.1109/JSAIT.2025.3594310.
 
